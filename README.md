@@ -26,9 +26,6 @@ Group B-15 | 2nd Year, 1st Semester
 
 ### Complete Circuit Design
 
-<img src="images/full-circuit-diagram-report-page-6.png" width="100%" />
-
-*Complete circuit design of the six-bit counter-type ADC.*
 
 ### Counter and R-2R Ladder Architecture
 
