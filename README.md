@@ -1,4 +1,16 @@
-# 6-Bit Counter-Type Analog-to-Digital Converter (ADC)
+  ## Project Gallery
+
+### Complete Circuit Diagram
+
+![Complete ADC circuit](images/full-circuit-diagram-report-page-6.png)
+
+### Counter and R-2R Ladder Circuit
+
+![Counter and ladder schematic](images/counter-and-ladder-schematic.png)
+
+### Physical Breadboard Prototype
+
+![ADC breadboard prototype](images/breadboard-prototype-photo.jpg)# 6-Bit Counter-Type Analog-to-Digital Converter (ADC)
 
 A NI Multisim laboratory project that demonstrates analog-to-digital conversion using a counter-based (digital-ramp) architecture.
 
