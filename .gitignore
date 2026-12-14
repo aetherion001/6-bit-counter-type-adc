@@ -1,0 +1,13 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+
+# Multisim working/backup files (keep your intentional project files)
+*.ms~
